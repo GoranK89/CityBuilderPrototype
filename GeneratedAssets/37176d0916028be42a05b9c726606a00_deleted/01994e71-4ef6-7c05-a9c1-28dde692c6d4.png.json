@@ -1,0 +1,20 @@
+{
+    "asset": "37176d0916028be42a05b9c726606a00",
+    "fileName": "01994e71-4ef6-7c05-a9c1-28dde692c6d4.png",
+    "prompt": "A 2D sprite of a wood harvesting building in a primitive era, designed for an economy/city-building game. The perspective should resemble that of RimWorld, with a rustic and simple design featuring wooden logs, thatched roofs, and basic tools like axes and saws scattered around. It should be purely a building, no background decorations.",
+    "negativePrompt": "ground or surrounding decorations",
+    "model": "426bd2d1-03db-4d52-9879-615f8a456345",
+    "modelName": "Isometric",
+    "customSeed": -1,
+    "w3CTraceId": "14a95a0ded4f04dbd9b90bdf30a18945",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

@@ -1,0 +1,20 @@
+{
+    "asset": "1750e48cecd9b304a91b0859e8beccf3",
+    "fileName": "0199df25-9852-7212-9c05-9faeeb91846c.png",
+    "prompt": "2D top-down sprite asset for a city builder game, flat orthographic perspective (no isometric tilt!!! Purely overhead view with subtle shading for depth). The subject is a modest starter tent base camp, serving as an initial shelter and housing hub for early-game colonists. Constructed from primitive materials: woven grass for the roof and walls, smeared reddish-brown mud for reinforcement and base structure, scattered rough wooden sticks forming the frame and supports, and draped mottled animal furs (grayish-brown with subtle fur texture) for tent flaps and interior lining. The overall shape is a low, irregular circular enclosure, with a central open fire pit, and a simple entry flap.",
+    "negativePrompt": "",
+    "model": "e019af84-3249-4fe3-81bc-a1ba0323fdce",
+    "modelName": "GPT Image 1 - High",
+    "customSeed": -1,
+    "w3CTraceId": "58f9e9b5549339fa3dbe89035fd3d517",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

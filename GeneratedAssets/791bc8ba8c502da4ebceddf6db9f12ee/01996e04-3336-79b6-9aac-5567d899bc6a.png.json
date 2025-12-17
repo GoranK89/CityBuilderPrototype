@@ -1,0 +1,20 @@
+{
+    "asset": "791bc8ba8c502da4ebceddf6db9f12ee",
+    "fileName": "01996e04-3336-79b6-9aac-5567d899bc6a.png",
+    "prompt": "A berry bush for a 2d top-down game.",
+    "negativePrompt": "",
+    "model": "5fa78152-02ea-492b-b8ea-777b31a8a2f8",
+    "modelName": "GPT Image 1 - Low",
+    "customSeed": -1,
+    "w3CTraceId": "3b74b28205df7da1473414477734fb43",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

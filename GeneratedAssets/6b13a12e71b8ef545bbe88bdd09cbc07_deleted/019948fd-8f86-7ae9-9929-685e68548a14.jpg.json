@@ -1,0 +1,20 @@
+{
+    "asset": "6b13a12e71b8ef545bbe88bdd09cbc07",
+    "fileName": "019948fd-8f86-7ae9-9929-685e68548a14.jpg",
+    "prompt": "Create a simple 2D sprite of a tribal tent designed for living. The hut should have a rustic, natural look, made of mud and straw, and fit seamlessly on a 2D tilemap. Ensure the sprite is optimized for use in a game, with clear outlines and a resolution suitable for tile-based environments",
+    "negativePrompt": "",
+    "model": "7a1d56ee-91f3-4a7f-b1ac-04a20d3283a1",
+    "modelName": "Environment Sprites",
+    "customSeed": -1,
+    "w3CTraceId": "034847029f4b981de251c4dc9232fead",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

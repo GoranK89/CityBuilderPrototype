@@ -1,0 +1,20 @@
+{
+    "asset": "5b723e4874d93d349ab8b8a167035068",
+    "fileName": "0199d9d2-8676-765c-8aca-8f1fb48dac06.png",
+    "prompt": "2d sprite of tall grass bush for a tribal theme city builder game.",
+    "negativePrompt": "",
+    "model": "e0b26c28-c771-454f-ae97-3be78d8b0159",
+    "modelName": "GPT Image 1 - Medium",
+    "customSeed": -1,
+    "w3CTraceId": "54dc7494c6d0646567594af3f80d5158",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

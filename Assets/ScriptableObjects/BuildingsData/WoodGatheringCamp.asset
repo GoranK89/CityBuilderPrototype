@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4495cc4e80aa51640953e38e0b3b25a4, type: 3}
+  m_Name: WoodGatheringCamp
+  m_EditorClassIdentifier: Assembly-CSharp::BuildingTypeSO
+  buildingName: Wood Gathering Camp
+  buildingDescription: This is where wood is gathered
+  buildingCosts:
+  - resourceType: {fileID: 11400000, guid: 0da515bf6f9de8b4ba1aec584f21fc85, type: 2}
+    cost: 5
+  maxOccupancy: 6
+  storageSpace: 200
+  prefab: {fileID: 6141564383536781606, guid: 67953afbc5554cf479d577e72a3bdb42, type: 3}
+  sprite: {fileID: 21300000, guid: dfd9d5bac3c58bb408bac100cceb222f, type: 3}

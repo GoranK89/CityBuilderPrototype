@@ -1,0 +1,20 @@
+{
+    "asset": "0d7f1f640a967364591d8dd08bd160bc",
+    "fileName": "019948f2-d019-71a7-aed2-9986a75df528.jpg",
+    "prompt": "A primitive hut for wood gathering tribe themed. It should seamlessly fit on a 2d tilemap. It should just hat the building.",
+    "negativePrompt": "no backgrounds or things",
+    "model": "7a1d56ee-91f3-4a7f-b1ac-04a20d3283a1",
+    "modelName": "Environment Sprites",
+    "customSeed": -1,
+    "w3CTraceId": "532e61ee3879c4a95d292edbedc60661",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

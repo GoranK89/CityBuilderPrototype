@@ -1,0 +1,20 @@
+{
+    "asset": "2b9550796cb841b41841ea99c3de30e7",
+    "fileName": "01993455-8b46-7dc1-8a83-92fad89254e2.jpg",
+    "prompt": "UI icon for berries. Minimalistic for a tribal style game. Display a simple basket of berries.",
+    "negativePrompt": "",
+    "model": "072fd6c7-1a92-4d41-b504-c46546b0dd28",
+    "modelName": "Game UI Essentials",
+    "customSeed": -1,
+    "w3CTraceId": "3b25126f05d0dde68a34f4843e5fd85a",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

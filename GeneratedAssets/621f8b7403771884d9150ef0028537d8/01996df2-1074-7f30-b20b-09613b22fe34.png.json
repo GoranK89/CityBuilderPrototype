@@ -1,0 +1,20 @@
+{
+    "asset": "621f8b7403771884d9150ef0028537d8",
+    "fileName": "01996df2-1074-7f30-b20b-09613b22fe34.png",
+    "prompt": "A tribal villager sprite with basic visuals, similar to the art style of RimWorld or Prison Architect. The villager is clothed simply.",
+    "negativePrompt": "",
+    "model": "5fa78152-02ea-492b-b8ea-777b31a8a2f8",
+    "modelName": "GPT Image 1 - Low",
+    "customSeed": -1,
+    "w3CTraceId": "ceff01e54a66d6ee78b4067cc73517d3",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

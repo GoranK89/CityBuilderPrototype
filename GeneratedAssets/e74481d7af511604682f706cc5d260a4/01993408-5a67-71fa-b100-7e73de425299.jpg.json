@@ -1,0 +1,20 @@
+{
+    "asset": "e74481d7af511604682f706cc5d260a4",
+    "fileName": "01993408-5a67-71fa-b100-7e73de425299.jpg",
+    "prompt": "UI icon for wood, tribal theme. It should be in a stacked pile, clearly recognisable as a symbol of wood resource.",
+    "negativePrompt": "",
+    "model": "072fd6c7-1a92-4d41-b504-c46546b0dd28",
+    "modelName": "Game UI Essentials",
+    "customSeed": -1,
+    "w3CTraceId": "10fecd9ac7503a61e1845a14179ad331",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

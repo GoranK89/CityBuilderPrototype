@@ -1,0 +1,20 @@
+{
+    "asset": "1ce1d2eb5143b804ca6b8abba8e3072b",
+    "fileName": "01994e58-5b4e-72e7-b8e3-c112f7ae920d.jpg",
+    "prompt": "A tribal house for a city building game",
+    "negativePrompt": "",
+    "model": "062ee979-83a9-42b0-b703-035a39d11703",
+    "modelName": "Minimalist 3D Props 2.0",
+    "customSeed": -1,
+    "w3CTraceId": "8dc5ab3c7a8e01734dc3c1c58cca662e",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

@@ -1,0 +1,11 @@
+{
+    "asset": "f8c8125c0d2aca043912752977eb9221",
+    "fileName": "01994902-707f-7014-93f6-bddd81243b1e_Preview.png",
+    "prompt": "A 2D tribal city builder terrain layer, featuring earthy tones, natural textures, and tribal patterns. The terrain should include grassy plains, dirt paths, and scattered rocks, with a hand-painted, slightly cartoonish style.",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 1494821380,
+    "w3CTraceId": "da75f5e436bb0e3a8b019ecb57861a90",
+    "refinementMode": "Generation"
+}

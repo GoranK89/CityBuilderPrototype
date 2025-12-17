@@ -1,0 +1,20 @@
+{
+    "asset": "c4656ba1dd160c34d859c52bd8fd726c",
+    "fileName": "019a98b8-d12c-7094-964e-c4480a771496.png",
+    "prompt": "",
+    "negativePrompt": "",
+    "model": "",
+    "modelName": "",
+    "customSeed": -1,
+    "w3CTraceId": "7b40716c9497b5868d6fd7bb9e2948bf",
+    "refinementMode": "RemoveBackground",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

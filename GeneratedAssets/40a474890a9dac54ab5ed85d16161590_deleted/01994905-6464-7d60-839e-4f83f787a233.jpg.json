@@ -1,0 +1,20 @@
+{
+    "asset": "40a474890a9dac54ab5ed85d16161590",
+    "fileName": "01994905-6464-7d60-839e-4f83f787a233.jpg",
+    "prompt": "Design a highly detailed 2D isometric sprite for a tribal HQ building in a city builder game. The building should act as the central structure of the settlement, symbolizing leadership and community. Use natural materials like wood, stone, and straw, and include intricate tribal decorations such as banners, totems, carvings, and symbols. The design should feature a large thatched roof, sturdy wooden beams, and possibly a ceremonial area or fire pit to reflect its cultural and functional significance. The style should be semi-realistic with hand-painted textures, emphasizing earthy tones and fitting seamlessly into an isometric tilemap layout. Ensure the sprite conveys a sense of importance and blends well with other tribal-themed structures",
+    "negativePrompt": "",
+    "model": "84ca62bc-f5d1-422d-9fa7-ca765719f1a0",
+    "modelName": "Sleek 3D Isometrics",
+    "customSeed": -1,
+    "w3CTraceId": "0dea80d1892dc0569db81f181be04649",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

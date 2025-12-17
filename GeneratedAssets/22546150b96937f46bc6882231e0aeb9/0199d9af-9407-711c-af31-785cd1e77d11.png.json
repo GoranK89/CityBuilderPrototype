@@ -1,0 +1,20 @@
+{
+    "asset": "22546150b96937f46bc6882231e0aeb9",
+    "fileName": "0199d9af-9407-711c-af31-785cd1e77d11.png",
+    "prompt": "2d top down view sprite for a house made of straw and mud. It should be suitable for a 2d, top-down game.",
+    "negativePrompt": "",
+    "model": "5fa78152-02ea-492b-b8ea-777b31a8a2f8",
+    "modelName": "GPT Image 1 - Low",
+    "customSeed": -1,
+    "w3CTraceId": "5f620a838240de7f0befef986677700f",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

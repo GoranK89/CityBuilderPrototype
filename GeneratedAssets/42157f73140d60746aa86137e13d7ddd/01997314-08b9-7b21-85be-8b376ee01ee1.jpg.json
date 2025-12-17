@@ -1,0 +1,20 @@
+{
+    "asset": "42157f73140d60746aa86137e13d7ddd",
+    "fileName": "01997314-08b9-7b21-85be-8b376ee01ee1.jpg",
+    "prompt": "minimalistic resource icon for water.",
+    "negativePrompt": "",
+    "model": "03d5ab0c-51c5-44a0-ba07-822e93561aca",
+    "modelName": "Game Icons",
+    "customSeed": -1,
+    "w3CTraceId": "ba5bf265803086a508a24ff52b556f9d",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

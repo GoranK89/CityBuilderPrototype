@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4495cc4e80aa51640953e38e0b3b25a4, type: 3}
+  m_Name: FoodGatheringCamp
+  m_EditorClassIdentifier: Assembly-CSharp::BuildingTypeSO
+  buildingName: Food Gathering Camp
+  buildingDescription: Food is foraged here!
+  buildingCosts:
+  - resourceType: {fileID: 11400000, guid: 0da515bf6f9de8b4ba1aec584f21fc85, type: 2}
+    cost: 5
+  maxOccupancy: 6
+  storageSpace: 100
+  prefab: {fileID: 6236688682252249000, guid: 9edafba7b6d86d141b01f4beb251c3ec, type: 3}
+  sprite: {fileID: 21300000, guid: 983d4530078e8964b9ad3e187903a5a7, type: 3}

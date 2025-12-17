@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4495cc4e80aa51640953e38e0b3b25a4, type: 3}
+  m_Name: VillagerHouseStraw
+  m_EditorClassIdentifier: Assembly-CSharp::BuildingTypeSO
+  buildingName: Straw House
+  buildingDescription: A simple house
+  buildingCosts:
+  - resourceType: {fileID: 11400000, guid: 0da515bf6f9de8b4ba1aec584f21fc85, type: 2}
+    cost: 10
+  - resourceType: {fileID: 11400000, guid: 0d2942d28a91e4249a1d3711e4484f83, type: 2}
+    cost: 2
+  maxOccupancy: 5
+  storageSpace: 30
+  prefab: {fileID: 3767341994174928535, guid: 9758e7dffe7085241bd94702eda1efd2, type: 3}
+  sprite: {fileID: 21300000, guid: 22546150b96937f46bc6882231e0aeb9, type: 3}

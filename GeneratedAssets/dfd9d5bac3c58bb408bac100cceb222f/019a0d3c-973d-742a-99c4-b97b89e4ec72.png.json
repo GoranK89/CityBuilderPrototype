@@ -1,0 +1,20 @@
+{
+    "asset": "dfd9d5bac3c58bb408bac100cceb222f",
+    "fileName": "019a0d3c-973d-742a-99c4-b97b89e4ec72.png",
+    "prompt": "Generate a 2D sprite of a tribal wood-cutting camp with crude tools like stone axes, in a top-down view perspective similar to RimWorld",
+    "negativePrompt": "",
+    "model": "e0b26c28-c771-454f-ae97-3be78d8b0159",
+    "modelName": "GPT Image 1 - Medium",
+    "customSeed": -1,
+    "w3CTraceId": "87851acf73da50865a08cc2cb60b0ae4",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

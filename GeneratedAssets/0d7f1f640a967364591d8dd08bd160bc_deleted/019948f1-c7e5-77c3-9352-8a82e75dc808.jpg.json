@@ -1,0 +1,20 @@
+{
+    "asset": "0d7f1f640a967364591d8dd08bd160bc",
+    "fileName": "019948f1-c7e5-77c3-9352-8a82e75dc808.jpg",
+    "prompt": "A hut for wood gathering. It should seamlessly fit on a 2d tilemap.",
+    "negativePrompt": "",
+    "model": "7a1d56ee-91f3-4a7f-b1ac-04a20d3283a1",
+    "modelName": "Environment Sprites",
+    "customSeed": -1,
+    "w3CTraceId": "04399259f73bfdff2adbf9ed57eeda51",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

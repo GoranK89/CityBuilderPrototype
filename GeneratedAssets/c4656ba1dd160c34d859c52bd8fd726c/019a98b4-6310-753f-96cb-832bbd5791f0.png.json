@@ -1,0 +1,20 @@
+{
+    "asset": "c4656ba1dd160c34d859c52bd8fd726c",
+    "fileName": "019a98b4-6310-753f-96cb-832bbd5791f0.png",
+    "prompt": "A HUD resource icon for animal skin, simple design, brown color theme. Should not have text.",
+    "negativePrompt": "",
+    "model": "8236ed86-a78c-421f-9aeb-d62831026d89",
+    "modelName": "GPT Image 1 - Medium",
+    "customSeed": -1,
+    "w3CTraceId": "aaf2a2e23406bc5b6e37b5febd5d9669",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

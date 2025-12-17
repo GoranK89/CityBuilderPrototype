@@ -1,0 +1,20 @@
+{
+    "asset": "6b13a12e71b8ef545bbe88bdd09cbc07",
+    "fileName": "019948fe-e0d6-7220-8864-c8ac10aa0d43.jpg",
+    "prompt": "Create a simple 2D sprite of a tribal tent designed for living. The hut should have a rustic, natural look, made of mud and straw, and fit seamlessly on a 2D tilemap. Ensure the sprite is optimized for use in a game, with clear outlines and a resolution suitable for tile-based environments",
+    "negativePrompt": "",
+    "model": "c72f7c83-79d3-42f0-a777-d5c07b2dd7bd",
+    "modelName": "The Housing Market",
+    "customSeed": -1,
+    "w3CTraceId": "db04e46dddde7b0da795e883261c23d3",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

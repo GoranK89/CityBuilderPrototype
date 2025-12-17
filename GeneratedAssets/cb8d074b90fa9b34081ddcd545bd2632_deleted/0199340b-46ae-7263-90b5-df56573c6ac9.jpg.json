@@ -1,0 +1,20 @@
+{
+    "asset": "cb8d074b90fa9b34081ddcd545bd2632",
+    "fileName": "0199340b-46ae-7263-90b5-df56573c6ac9.jpg",
+    "prompt": "Design a stylized UI icon of a fish for a tribal-themed game. The fish should have bold, geometric patterns inspired by tribal art, with sharp lines and intricate details. Use earthy tones like brown, beige, and muted greens, complemented by accents of vibrant colors such as turquoise or red. The icon should be minimalistic yet convey a sense of cultural richness, fitting seamlessly into a tribal aesthetic. Ensure the design is clear and recognizable at small sizes for UI purposes",
+    "negativePrompt": "",
+    "model": "072fd6c7-1a92-4d41-b504-c46546b0dd28",
+    "modelName": "Game UI Essentials",
+    "customSeed": -1,
+    "w3CTraceId": "784b89903fb2ba1f8a3e9ac9858e059b",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

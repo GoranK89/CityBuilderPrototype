@@ -1,0 +1,20 @@
+{
+    "asset": "6b13a12e71b8ef545bbe88bdd09cbc07",
+    "fileName": "01991643-4860-7cd7-b30a-3bcaaaa12854.png",
+    "prompt": "A simple tent, stone age theme, signs of use. Decorated with animal bones.",
+    "negativePrompt": "",
+    "model": "4652c080-58ea-4c6a-a50d-d8418cbfec53",
+    "modelName": "Isometric Enchantment",
+    "customSeed": -1,
+    "w3CTraceId": "ced96849901ec7a7beaa1b5f14376cc0",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

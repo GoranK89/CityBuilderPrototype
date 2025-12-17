@@ -1,0 +1,20 @@
+{
+    "asset": "9dcebbca1f6874541baedeba97f4af08",
+    "fileName": "01990bed-e346-751f-8f7f-61a6c86aa3da.png",
+    "prompt": "Create a seamless grass tile sprite for a tribal city builder game. The tile should have a natural and lush appearance, with subtle texture variations to make it visually interesting. Ensure the edges are seamless for tiling purposes. The dimensions should be 64x64 pixels, and the style should match a hand-painted or slightly stylized aesthetic suitable for a tribal-themed environment.",
+    "negativePrompt": "",
+    "model": "64aa016b-8afe-4a24-9b41-d3fb2d8171d0",
+    "modelName": "Strategy Game Map",
+    "customSeed": -1,
+    "w3CTraceId": "c0f46520b4cc538f5ca202d56476edea",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

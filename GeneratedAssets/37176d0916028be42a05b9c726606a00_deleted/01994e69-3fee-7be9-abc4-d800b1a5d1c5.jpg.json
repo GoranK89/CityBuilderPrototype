@@ -1,0 +1,20 @@
+{
+    "asset": "37176d0916028be42a05b9c726606a00",
+    "fileName": "01994e69-3fee-7be9-abc4-d800b1a5d1c5.jpg",
+    "prompt": "A 2D sprite of a wood harvesting building in a primitive era, designed for an economy/city-building game. The perspective should resemble that of RimWorld or Stardew Valley, with a rustic and simple design featuring wooden logs, thatched roofs, and basic tools like axes and saws scattered around. It should be purely a building, no background decorations.",
+    "negativePrompt": "",
+    "model": "7a1d56ee-91f3-4a7f-b1ac-04a20d3283a1",
+    "modelName": "Environment Sprites",
+    "customSeed": -1,
+    "w3CTraceId": "394a27ce7c049a43dc3e78b2212d347a",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

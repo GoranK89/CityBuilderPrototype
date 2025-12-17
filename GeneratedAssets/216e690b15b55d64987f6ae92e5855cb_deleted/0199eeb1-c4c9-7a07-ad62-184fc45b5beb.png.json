@@ -1,0 +1,20 @@
+{
+    "asset": "216e690b15b55d64987f6ae92e5855cb",
+    "fileName": "0199eeb1-c4c9-7a07-ad62-184fc45b5beb.png",
+    "prompt": "A circle that apears under a selected unit. Tribal style",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": -1,
+    "w3CTraceId": "0198160485ffb7dc4d78a8d7f35176d7",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

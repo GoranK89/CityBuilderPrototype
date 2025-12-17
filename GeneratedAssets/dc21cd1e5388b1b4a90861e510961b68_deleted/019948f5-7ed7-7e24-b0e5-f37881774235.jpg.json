@@ -1,0 +1,20 @@
+{
+    "asset": "dc21cd1e5388b1b4a90861e510961b68",
+    "fileName": "019948f5-7ed7-7e24-b0e5-f37881774235.jpg",
+    "prompt": "Create a simple 2D sprite of a tribal hut designed for wood gathering. The hut should have a rustic, natural look, made of mud and straw, and fit seamlessly on a 2D tilemap. Ensure the sprite is optimized for use in a game, with clear outlines and a resolution suitable for tile-based environments.",
+    "negativePrompt": "",
+    "model": "c72f7c83-79d3-42f0-a777-d5c07b2dd7bd",
+    "modelName": "The Housing Market",
+    "customSeed": -1,
+    "w3CTraceId": "cb12b4ec89a7364632ccef2525ff9c73",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

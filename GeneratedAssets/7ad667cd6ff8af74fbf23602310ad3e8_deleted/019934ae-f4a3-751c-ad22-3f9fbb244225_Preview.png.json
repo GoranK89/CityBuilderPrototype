@@ -1,0 +1,11 @@
+{
+    "asset": "7ad667cd6ff8af74fbf23602310ad3e8",
+    "fileName": "019934ae-f4a3-751c-ad22-3f9fbb244225_Preview.png",
+    "prompt": "tribal 2D top-down world floor background. Scattered stones, grass, patches of dirt.",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 747010740,
+    "w3CTraceId": "58d58292193449688dd770d404b4462e",
+    "refinementMode": "Generation"
+}

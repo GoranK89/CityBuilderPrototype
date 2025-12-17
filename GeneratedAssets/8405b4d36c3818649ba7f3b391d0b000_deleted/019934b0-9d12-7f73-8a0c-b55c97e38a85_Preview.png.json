@@ -1,0 +1,11 @@
+{
+    "asset": "8405b4d36c3818649ba7f3b391d0b000",
+    "fileName": "019934b0-9d12-7f73-8a0c-b55c97e38a85_Preview.png",
+    "prompt": "tribal 2D top-down world floor background",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 936502944,
+    "w3CTraceId": "77eaf0a3841677ebff4152fdf630301c",
+    "refinementMode": "Generation"
+}

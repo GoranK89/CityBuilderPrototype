@@ -1,0 +1,20 @@
+{
+    "asset": "983d4530078e8964b9ad3e187903a5a7",
+    "fileName": "019a0d4d-ecf6-7746-8ea0-2a307ec730f1.png",
+    "prompt": "Generate a 2D sprite of a tribal food-gathering camp with simple grass wowen baskets and a storage tent, in a top-down view perspective similar to RimWorld",
+    "negativePrompt": "",
+    "model": "e0b26c28-c771-454f-ae97-3be78d8b0159",
+    "modelName": "GPT Image 1 - Medium",
+    "customSeed": -1,
+    "w3CTraceId": "207264c7d5bf0de9c2e3522551141306",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

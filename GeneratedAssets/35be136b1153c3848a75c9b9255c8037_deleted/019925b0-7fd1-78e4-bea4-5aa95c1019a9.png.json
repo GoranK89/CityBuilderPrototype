@@ -1,0 +1,20 @@
+{
+    "asset": "35be136b1153c3848a75c9b9255c8037",
+    "fileName": "019925b0-7fd1-78e4-bea4-5aa95c1019a9.png",
+    "prompt": "tribal wood harvesting place. Tools like simple stone axes are stacked around it.",
+    "negativePrompt": "no background or clutter",
+    "model": "4652c080-58ea-4c6a-a50d-d8418cbfec53",
+    "modelName": "Isometric Enchantment",
+    "customSeed": -1,
+    "w3CTraceId": "ea0953b27eb5dbc00776dc12f92da52e",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}
